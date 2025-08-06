@@ -298,12 +298,12 @@ def init_db():
 
 def get_session():
     """Get a new database session"""
-    return Session()
+    return SessionFactory()
 
 @contextmanager
 def get_db_session():
     """Context manager for database sessions with automatic cleanup"""
-    session = get_session()
+    session = SessionFactory()
     try:
         yield session
         session.commit()

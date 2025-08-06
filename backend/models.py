@@ -126,7 +126,7 @@ class UserModel:
 
 class MessageModel:
     @staticmethod
-    def create_message(sender_id, receiver_id, content=None, message_type='text', file_info=None, session=None):
+    def create_message(sender_id, receiver_id, content=None, message_type='text', file_info=None, reply_to_id=None, session=None):
         """Create a new message with proper error handling"""
         should_close_session = session is None
         if session is None:
@@ -149,7 +149,8 @@ class MessageModel:
                 content=content,
                 message_type=message_type,
                 is_read=False,
-                timestamp=datetime.utcnow()
+                timestamp=datetime.utcnow(),
+                reply_to_id=reply_to_id
             )
             
             # Add file information if provided
@@ -208,6 +209,7 @@ class MessageModel:
             
             for message in messages:
                 message.is_read = True
+                message.read_at = datetime.utcnow()
             
             session.commit()
             logger.info(f"Marked {len(messages)} messages as read for {receiver_id} from {sender_id}")

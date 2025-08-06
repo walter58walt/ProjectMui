@@ -2,7 +2,7 @@ from flask_socketio import emit, join_room, leave_room, disconnect
 from flask_jwt_extended import decode_token
 from flask import request
 from models import UserModel, MessageModel
-from database import get_db_session, CallSession
+from database import get_db_session, CallSession, Message
 from datetime import datetime, timedelta
 import logging
 import json

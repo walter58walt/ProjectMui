@@ -1,0 +1,22 @@
+2025-08-06 09:06:40,125 - engineio.server - INFO - Server initialized for threading.
+2025-08-06 09:06:40,125 - database - INFO - Initializing database...
+2025-08-06 09:06:40,126 - database - INFO - Database initialized successfully
+2025-08-06 09:06:40,126 - __main__ - INFO - Database initialized successfully
+2025-08-06 09:06:40,126 - __main__ - INFO - Upload directory created: uploads
+2025-08-06 09:06:40,130 - __main__ - INFO - Starting Chat Application Server...
+2025-08-06 09:06:40,135 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.30.0.2:5000
+2025-08-06 09:06:40,135 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 10:07:34,694 - engineio.server - INFO - Server initialized for threading.
+2025-08-06 10:07:34,694 - database - INFO - Initializing database...
+2025-08-06 10:07:34,695 - database - INFO - Database initialized successfully
+2025-08-06 10:07:34,695 - __main__ - INFO - Database initialized successfully
+2025-08-06 10:07:34,695 - __main__ - INFO - Upload directory created: uploads
+2025-08-06 10:07:34,698 - __main__ - INFO - Starting Chat Application Server...
+2025-08-06 10:07:34,704 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.30.0.2:5000
+2025-08-06 10:07:34,704 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
